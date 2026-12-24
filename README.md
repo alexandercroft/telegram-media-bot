@@ -139,6 +139,7 @@ On 24 December 2026, on macOS with Apple Silicon: downloading a YouTube video, t
 
 - [The TET](https://github.com/alexandercroft/the-tet) — downloads media from YouTube, Instagram, TikTok, Threads and Telegram
 - [SCRIBE](https://github.com/alexandercroft/scribe) — turns audio and video into text locally on a Mac
+- [WASH](https://github.com/alexandercroft/wash) — removes GPS, metadata and C2PA from photos and videos on your Mac
 - [AI video editing](https://github.com/alexandercroft/ai-video-editing) — how to edit video with Claude Code or Codex
 - [All tools](https://github.com/alexandercroft)
 

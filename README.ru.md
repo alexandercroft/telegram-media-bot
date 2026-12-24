@@ -139,6 +139,7 @@ cd ~/Apps/telegram-media-bot && venv/bin/python bot.py
 
 - [The TET](https://github.com/alexandercroft/the-tet/blob/main/README.ru.md) — скачивает медиа из YouTube, Instagram, TikTok, Threads и Telegram
 - [SCRIBE](https://github.com/alexandercroft/scribe/blob/main/README.ru.md) — переводит аудио и видео в текст прямо на Mac
+- [WASH](https://github.com/alexandercroft/wash/blob/main/README.ru.md) — убирает координаты, метаданные и C2PA из фото и видео на твоём Mac
 - [Монтаж видео с нейросетью](https://github.com/alexandercroft/ai-video-editing/blob/main/README.ru.md) — как монтировать с Claude Code или Codex
 - [Все инструменты](https://github.com/alexandercroft)
 
