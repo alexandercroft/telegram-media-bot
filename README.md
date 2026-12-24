@@ -117,7 +117,7 @@ From now on macOS starts SCRIBE and the bot at login and restarts them after a c
 - **50 MB.** The Telegram Bot API does not accept larger uploads from a bot. Such files stay in `~/Downloads/telegram-media-bot`, and the bot tells you the path.
 - **The Mac must be awake.** When it sleeps, the bot does not answer.
 - **What leaves your computer.** Files and texts go through Telegram. For translation, the text goes to MyMemory. Speech recognition runs on your Mac.
-- **Cookies.** The TET can read cookies from your Chrome for posts that need a login. Sites may restrict an account for automated access, so do not use an account you cannot afford to lose.
+- **Cookies.** The TET can read cookies from your Chrome for posts that need a login, except on Instagram, where it never uses your account. Sites may restrict an account for automated access, so do not use an account you cannot afford to lose.
 - Download only what you have the right to download.
 
 ## If something does not work
