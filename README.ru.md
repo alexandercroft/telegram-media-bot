@@ -25,7 +25,7 @@ Telegram ◀──файл или текст──┘
 - [The TET](https://github.com/alexandercroft/the-tet/blob/main/README.ru.md) и [SCRIBE](https://github.com/alexandercroft/scribe/blob/main/README.ru.md), оба бесплатные
 - около 3 ГБ под модель Whisper
 
-**Простой путь:** открой Claude Code или Codex и напиши: «Поставь мне этого бота по AGENTS.md: https://github.com/alexandercroft/telegram-media-bot». Самому останется создать бота в Telegram и вставить токен в файл.
+**Простой путь:** открой Claude Code или Codex и напиши: `Поставь мне этого бота по AGENTS.md: https://github.com/alexandercroft/telegram-media-bot`. Самому останется создать бота в Telegram и вставить токен в файл.
 
 ## Установка
 

@@ -25,7 +25,7 @@ Telegram ◀──file or text──┘
 - [The TET](https://github.com/alexandercroft/the-tet) and [SCRIBE](https://github.com/alexandercroft/scribe), both free
 - about 3 GB for the Whisper model
 
-**The easy way:** open Claude Code or Codex and write: "Set up this bot for me, follow AGENTS.md: https://github.com/alexandercroft/telegram-media-bot". You will only need to create the bot in Telegram and paste the token into a file.
+**The easy way:** open Claude Code or Codex and write: `Set up this bot for me, follow AGENTS.md: https://github.com/alexandercroft/telegram-media-bot`. You will only need to create the bot in Telegram and paste the token into a file.
 
 ## Setup
 
