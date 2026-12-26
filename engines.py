@@ -1,6 +1,7 @@
 """The bot's two workers: The TET downloads, SCRIBE transcribes and translates."""
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import tempfile
@@ -8,6 +9,9 @@ import time
 from pathlib import Path
 
 import requests
+
+MAX_FILE_BYTES = 50 * 1024 * 1024  # Bot API upload limit
+os.environ["TET_MAX_BYTES"] = str(MAX_FILE_BYTES)  # The TET skips a larger version of a video
 
 DOWNLOAD_TIMEOUT = 3600
 TRANSCRIBE_TIMEOUT = 1800

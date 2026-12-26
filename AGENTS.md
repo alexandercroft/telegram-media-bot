@@ -18,7 +18,7 @@ Instructions for an AI coding agent. Reply in the user's language. Full guide: [
 5. Create the bot's `venv`, copy `config.example.json` to `config.json`, `chmod 600 config.json`. Set `language` and `translate_to` to the user's language.
 6. Ask the user to create a bot in @BotFather and to paste the token into `config.json`.
 7. Start SCRIBE and the bot. Ask the user to write to the bot, put the ID it replies with into `owner_id`, restart.
-8. Ask the user to send a link in both modes. Only then offer `autostart.sh`.
+8. Ask the user to send a link in both modes. Only then offer `autostart.sh`. Links wait in `queue.json`; do not delete it while the bot has work.
 9. Offer to add the user's own email for translation to `~/Apps/scribe/config.json`; say that the text goes to MyMemory.
 
 At the end, say what works, what you did not check and how to turn the bot off.
